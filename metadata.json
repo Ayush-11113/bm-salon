@@ -1,0 +1,8 @@
+{
+  "name": "Bahoo Makeover Salon",
+  "description": "Ultra-modern, formal luxury salon website for Bahoo Makeover Salon in Sector 37D, Gurugram, featuring signature hair care, bridal makeup, skincare services, and direct WhatsApp appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
